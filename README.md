@@ -57,10 +57,6 @@ VENDOR_INVENTORY/
 ├── dashboard/ # Power BI or dashboard exports
 │ └── Vendor_inventory_dashboard.pbix
 │
-├── logs/ # Log files generated during processing
-│ ├── get_vendor_summary.log
-│ └── ingestion_db.log
-│
 ├── notebooks/ # Jupyter notebooks for EDA and analytics
 │ └── Vendor Performance.ipynb
 │
